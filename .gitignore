@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+
+# Editor directories and files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln
+
+# Logs
+*.log
